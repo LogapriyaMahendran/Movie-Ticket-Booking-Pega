@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b1c5b4fd-6e14-477b-b2b8-26b30464f81b" />
 # Movie Ticket Booking Management Application (Pega Platform)
 
 ## 📌 Overview
